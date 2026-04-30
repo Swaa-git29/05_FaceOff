@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaceOff â€” You vs. History's Greatest Minds</title>
+    <meta name="description" content="Choose a historical genius. Debate them on any topic. They respond using their actual documented philosophies.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="select-screen">
+        <h1 id="select-title">CHOOSE YOUR OPPONENT</h1>
+        <p id="select-sub">Select a mind to challenge in intellectual combat.</p>
+        <div id="character-arc">
+            <div class="char-portrait" data-char="einstein">
+                <div class="portrait-frame">
+                    <div class="portrait-bg einstein-bg"></div>
+                    <div class="portrait-icon">ðŸ§ </div>
+                </div>
+                <div class="portrait-name">Einstein</div>
+                <div class="portrait-field">Physics & Relativity</div>
+            </div>
+            <div class="char-portrait" data-char="gandhi">
+                <div class="portrait-frame">
+                    <div class="portrait-bg gandhi-bg"></div>
+                    <div class="portrait-icon">ðŸ•Šï¸</div>
+                </div>
+                <div class="portrait-name">Gandhi</div>
+                <div class="portrait-field">Peace & Freedom</div>
+            </div>
+            <div class="char-portrait" data-char="tesla">
+                <div class="portrait-frame">
+                    <div class="portrait-bg tesla-bg"></div>
+                    <div class="portrait-icon">âš¡</div>
+                </div>
+                <div class="portrait-name">Tesla</div>
+                <div class="portrait-field">Invention & Energy</div>
+            </div>
+            <div class="char-portrait" data-char="cleopatra">
+                <div class="portrait-frame">
+                    <div class="portrait-bg cleo-bg"></div>
+                    <div class="portrait-icon">ðŸ‘‘</div>
+                </div>
+                <div class="portrait-name">Cleopatra</div>
+                <div class="portrait-field">Power & Diplomacy</div>
+            </div>
+            <div class="char-portrait" data-char="newton">
+                <div class="portrait-frame">
+                    <div class="portrait-bg newton-bg"></div>
+                    <div class="portrait-icon">ðŸŽ</div>
+                </div>
+                <div class="portrait-name">Newton</div>
+                <div class="portrait-field">Mathematics & Laws</div>
+            </div>
+            <div class="char-portrait" data-char="davinci">
+                <div class="portrait-frame">
+                    <div class="portrait-bg davinci-bg"></div>
+                    <div class="portrait-icon">ðŸŽ¨</div>
+                </div>
+                <div class="portrait-name">Da Vinci</div>
+                <div class="portrait-field">Art & Engineering</div>
+            </div>
+        </div>
+    </section>
+    <div id="lightning-slash" class="hidden">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="45,0 55,0 35,45 60,45 20,100 40,55 15,55" fill="#ffd700"/></svg>
+    </div>
+    <section id="arena" class="hidden">
+        <div id="arena-bg"></div>
+        <div id="opponent-side">
+            <div id="opponent-portrait">
+                <div id="opp-icon"></div>
+            </div>
+            <div id="opponent-name-label"></div>
+            <div id="opponent-bubble" class="speech-bubble">
+                <p id="opponent-text">I await your challenge with great curiosity...</p>
+            </div>
+        </div>
+        <div id="arena-center">
+            <div id="conviction-meter">
+                <div class="meter-label">CONVICTION</div>
+                <div class="meter-bar">
+                    <div id="meter-fill"></div>
+                </div>
+                <div id="meter-value">50</div>
+            </div>
+            <div id="crowd-row">
+                <span class="crowd-fig" data-reaction="neutral">ðŸ§</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ¤”</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ˜®</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ§</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ¤”</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ˜¶</span>
+                <span class="crowd-fig" data-reaction="neutral">ðŸ§</span>
+            </div>
+        </div>
+        <div id="your-side">
+            <div id="your-portrait">
+                <div id="your-icon">ðŸŽ¤</div>
+            </div>
+            <div id="your-label">YOU</div>
+            <div id="input-area">
+                <textarea id="debate-input" placeholder="Present your argument..." rows="3"></textarea>
+                <button id="send-btn">ARGUE â†’</button>
+            </div>
+        </div>
+        <button id="back-select">â† New Opponent</button>
+    </section>
+    <script src="audio-manager.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
